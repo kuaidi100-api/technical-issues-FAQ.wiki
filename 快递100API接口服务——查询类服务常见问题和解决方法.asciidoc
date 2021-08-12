@@ -2,7 +2,7 @@
 ### 实时查询、订阅和推送请求方式为x-www-form-urlencoded但错用成application/json，怎么处理？
 请用正确的x-www-form-urlencoded方式提交参数，也可以参考GitHub上的demo：https://github.com/kuaidi100-api
 
-## 查询请求类
+## 查询响应类
 ### 实时查询接口，查询有轨迹和查询无结果的响应报文字段是不一样的，怎么处理？
 查询失败和查无结果的响应报文与查询成功的字段不一样。建议先判断returnCode不为空时，即查询无结果或者是其他异常报错。
 
